@@ -1,0 +1,24 @@
+==说明==
+只写出已使用的类型。
+==CQ_Type_GroupMember==
+===源===
+lib\CoolQ_variable.pas
+===原型===
+<code>CQ_Type_GroupMember=</code><br>
+<code>	record</code><br>
+<code>		GroupID,					// 群号</code><br>
+<code>		QQID			: int64;	// QQ号</code><br>
+<code>		username,					// QQ昵称</code><br>
+<code>		nick			: string;	// 群名片</code><br>
+<code>		sex,						// 性别 0/男 1/女</code><br>
+<code>		age				: longint;	// 年龄</code><br>
+<code>		aera			: string;	// 地区</code><br>
+<code>		jointime,					// 入群时间</code><br>
+<code>		lastsent		: longint;	// 上次发言时间</code><br>
+<code>		level_name		: string;	// 头衔名字</code><br>
+<code>		permission		: longint;	// 权限等级 1/成员 2/管理员 3/群主</code><br>
+<code>		unfriendly		: boolean;	// 不良成员记录</code><br>
+<code>		title			: string;	// 自定义头衔</code><br>
+<code>		titleExpiretime : longint;	// 头衔过期时间</code><br>
+<code>		nickcanchange	: boolean;	// 管理员是否能协助改名</code><br>
+<code>	end;</code><br>
