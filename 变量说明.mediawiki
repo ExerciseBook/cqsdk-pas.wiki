@@ -1,0 +1,9 @@
+==AuthCode==
+===说明===
+应该是唯一的一个变量。。。。。。<br>
+无需修改。已在SDK中大量调用。<br>
+【你改了 \lib 文件夹下很多内容就会鬼畜了。
+===源===
+{APPID}.pas
+===原型===
+<code>AuthCode:longint;</code>
