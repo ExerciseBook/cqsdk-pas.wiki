@@ -1,0 +1,32 @@
+<center>
+{|
+!文件/文件夹
+!说明
+|-
+|com.binkic.cqdemo.json
+|配置文件
+|-
+|com.binkic.cqdemo.pas
+|主程序，用于编译dll<br>
+本文件夹会随SDK更新而更新，请勿随意改动以免造成不必要的麻烦。
+|-
+|lib\
+|这个文件夹里是这个"SDK"所用到的函数以及一些基本的函数。<br>
+本文件夹会随SDK更新而更新，请勿随意改动以免造成不必要的麻烦。
+|-
+|code\
+|存放你自己的代码的地方。<br>
+这个文件夹我一般不会更新。所以你更新SDK只要覆盖掉除了这个文件夹以外的文件就可以了。
+|-
+|code\main.pas
+|主程序。在这里添加你需要的库以及全局变量什么的。<br>
+可以使用<nowiki>{$INCLUDE XXX.pas}</nowiki>来达到分文件的目的。
+|-
+|code\menu.pas
+|菜单功能样例<br>
+里面需要的库已经在 com.binkic.cqdemo.pas 声明了。
+|-
+|code\event.pas
+|你们熟悉的事件处理所在的地方
+|}
+</center>
