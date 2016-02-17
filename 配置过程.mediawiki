@@ -1,0 +1,18 @@
+<br>
+=基本配置=
+#先 [https://codeload.github.com/ExerciseBook/cqsdk-pas/zip/master 下载代码] 并放在安全的地方。 
+#修改 com.binkic.cqdemo.pas 与 com.binkic.cqdemo.json 的文件名为你的APP ID
+#修改 com.binkic.cqdemo.pas 文件中的常量说明 CQAPPID 的值改为你的 APP ID
+#修改 com.binkic.cqdemo.json 文件中 name 的值 为你的 APP ID
+#然后就能食用了
+<br><br>
+=进一步配置=
+==修改函数名==
+#修改 json 中的函数名
+#修改 {APPID}.pas 中的函数名
+#若修改了 {APPPID}.pas 中的传递到 event.pas 的函数名的话 你需要在 event.pas 里再次修改
+#把 {APPID}.pas 中 exports 下的公开函数列表修改一下。
+#增加函数同理。
+<br>
+==增加运行库==
+#建议你还是在 {APPID}.pas 的 uses 下增加运行库，防止鬼畜。
