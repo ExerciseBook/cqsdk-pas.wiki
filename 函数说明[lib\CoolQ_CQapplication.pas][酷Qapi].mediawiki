@@ -524,3 +524,58 @@
 ==原型==
 <code>function CQ_i_setGroupMute(groupid,QQID,duration:int64):longint;</code><br>
 <br><br>
+
+=CQ_i_setGroupKick=
+==说明==
+{|
+|+置群员移除
+|-
+|colspan=2 align="center"|Auth=120
+|-
+|'''参数'''
+|'''说明'''
+|-
+|group
+|你想操作的人所在的群的群号
+|-
+|QQID
+|你想操作的人的QQ号
+|-
+|rejectaddrequest
+|是否不再接受这货的加群请求 '''真''' 为勾选
+|}
+==原型==
+<code>function CQ_i_setGroupKick(groupid,QQID:int64;rejectaddrequest:boolean):longint;</code><br>
+<br><br>
+
+=CQ_i_setDiscussLeave=
+==说明==
+{|
+|+置讨论组退出
+|-
+|colspan=2 align="center"|Auth=140
+|-
+|'''参数'''
+|'''说明'''
+|-
+|DiscussID
+|你想退出的讨论组的讨论组号
+|}
+==原型==
+<code>function CQ_i_setDiscussLeave(DiscussID:int64):longint;</code><br>
+<br><br>
+
+=CQ_i_setFatal=
+==说明==
+{|
+|+置致命错误提示
+|-
+|'''参数'''
+|'''说明'''
+|-
+|msg
+|你的致命错误的提示
+|}
+==原型==
+<code>function CQ_i_setFatal(msg:ansistring):longint;</code><br>
+<br><br>
