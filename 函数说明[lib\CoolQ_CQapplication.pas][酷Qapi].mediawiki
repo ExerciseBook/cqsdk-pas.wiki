@@ -542,7 +542,7 @@
 |你想操作的人的QQ号
 |-
 |rejectaddrequest
-|是否不再接受这货的加群请求 '''真''' 为勾选
+|是否不再接受这货的加群请求； '''真''' 为勾选
 |}
 ==原型==
 <code>function CQ_i_setGroupKick(groupid,QQID:int64;rejectaddrequest:boolean):longint;</code><br>
