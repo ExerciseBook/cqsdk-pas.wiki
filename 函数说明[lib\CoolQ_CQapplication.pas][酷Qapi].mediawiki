@@ -8,8 +8,8 @@
 Auth=106<br>
 {|
 |-
-|'''参数'''
-|'''说明'''
+!参数
+!说明
 |-
 |QQID
 |消息接受者
@@ -27,8 +27,8 @@ Auth=106<br>
 Auth=101<br>
 {|
 |-
-|'''参数'''
-|'''说明'''
+!参数
+!说明
 |-
 |groupid
 |你想把消息发送到哪个QQ群
@@ -46,8 +46,8 @@ Auth=101<br>
 Auth=103<br>
 {|
 |-
-|'''参数'''
-|'''说明'''
+!参数
+!说明
 |-
 |DiscussID
 |接受本消息的讨论组的ID
@@ -61,10 +61,11 @@ Auth=103<br>
 
 =CQ_i_sendLike=
 ==说明==
+发送赞<br>Auth=110<br>
 {|
 |-
-|'''参数'''
-|'''说明'''
+!参数
+!说明
 |-
 |QQID
 |被赞者QQ
@@ -75,11 +76,13 @@ Auth=103<br>
 
 =CQ_i_getRecord=
 ==说明==
-接受语音<br>Auth=30<br>
 {|
+|+接受语音
 |-
-|'''参数'''
-|'''说明'''
+|colspan=2 align="center"|Auth=30
+|-
+!参数
+!说明
 |-
 |filename
 |收到消息中的语音文件名(file)
@@ -90,4 +93,3 @@ Auth=103<br>
 ==原型==
 <code>function CQ_i_getRecord(filename,format:ansistring):ansistring;</code><br>
 <br><br>
-
