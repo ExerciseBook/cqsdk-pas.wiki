@@ -1,0 +1,33 @@
+==说明==
+这里是这个SDK已写好了的常量名及其值。
+
+=={APPID}.pas==
+===CQAPPID===
+====原型====
+<code> Const  CQAPPID='com.binkic.cqdemo'; </code>
+====说明====
+请把值修改成您的APPID<br>
+该常量会传递给酷Q<br>
+<br>
+<br>
+
+==lib\CoolQ_variable.pas==
+===换行符相关===
+====原型====
+<code>Const</code><br>
+<code> CR = #$0d;</code><br>
+<code> LF = #$0a;</code><br>
+<code>  CRLF = CR + LF;</code>
+====说明====
+就是普通的换行符←_← 你可以在程序中随意调用<br>
+<br>
+
+===酷Q相关===
+====原型====
+<code>Const</code><br>
+<code>	CQAPIVER=9;</code><br>
+<code>	CQAPIVERTEXT='9';</code><br>
+<code>	CQAPPINFO=CQAPIVERTEXT+','+CQAPPID;</code><br>
+====说明====
+返回给酷Q的一些信息，这三行不用修改<br>
+你只需要修改[[常量说明#APPID|CQAPPID]]的值就行了
