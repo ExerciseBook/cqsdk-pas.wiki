@@ -321,3 +321,117 @@
 <code>function CQ_i_setFriendAddRequest(const responseflag:pchar;responseoperation:longint;const remark:string):longint;</code><br>
 <br><br>
 
+=CQ_i_setGroupAnonymousMute=
+==说明==
+{|
+|+置匿名群员禁言
+|-
+|colspan=2 align="center"|Auth=124
+|-
+|'''参数'''
+|'''说明'''
+|-
+|group
+|你想禁言的人所在的群
+|-
+|fromAnonymous
+|通过事件函数参数传递获得
+|-
+|duration
+|禁言时长 单位秒 不支持解禁
+|}
+==原型==
+<code>function CQ_i_setGroupAnonymousMute(group:int64;fromAnonymous:string;duration:int64):longint;</code><br>
+<br><br>
+
+=CQ_i_setGroupWholeMute=
+==说明==
+{|
+|+置全群禁言
+|-
+|colspan=2 align="center"|Auth=123
+|-
+|'''参数'''
+|'''说明'''
+|-
+|groupid
+|你想操作的群
+|-
+|enableban
+|真则为禁言 假则为解除禁言
+|}
+==原型==
+<code>function CQ_i_setGroupWholeMute(groupid:int64;enableban:boolean):longint;</code><br>
+<br><br>
+
+=CQ_i_setGroupCard=
+==说明==
+{|
+|+置群成员名片
+|-
+|colspan=2 align="center"|Auth=126
+|-
+|'''参数'''
+|'''说明'''
+|-
+|group
+|你想操作的人所在的群
+|-
+|qq
+|你想操作的人的QQ
+|-
+|nick
+|你想设置的名片
+|}
+==原型==
+<code>function CQ_i_setGroupCard(group,qq:int64;nick:string):longint;</code><br>
+<br><br>
+
+=CQ_i_setGroupSpecialTitle=
+==说明==
+{|
+|+置群员专属头衔
+|-
+|colspan=2 align="center"|Auth=128
+|-
+|'''参数'''
+|'''说明'''
+|-
+|group
+|目标群
+|-
+|id
+|目标QQ
+|-
+|title
+|若要删除头衔，则留空
+|-
+|duration
+|专属头衔有效期，单位为秒。如果永久有效，这里填写-1
+|}
+==原型==
+<code>Function CQ_i_setGroupSpecialTitle(Group,ID:int64;Title:string;duration:int64):longint;</code><br>
+<br><br>
+
+=CQ_i_setGroupAdmin=
+==说明==
+{|
+|+置群管理员
+|-
+|colspan=2 align="center"|Auth=122
+|-
+|'''参数'''
+|'''说明'''
+|-
+|group
+|你想操作的人所在的QQ群
+|-
+|qq
+|你想操作的人的QQ
+|-
+|operation
+|true设置成管理员 false取消管理员
+|}
+==原型==
+<code>Function CQ_i_setGroupAdmin(group,qq:int64;operation:boolean):longint;</code><br>
+<br><br>
