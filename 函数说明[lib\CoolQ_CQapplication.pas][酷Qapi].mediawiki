@@ -4,9 +4,10 @@
 
 =CQ_i_sendPrivateMsg=
 ==说明==
-发送私聊<br>
-Auth=106<br>
 {|
+|+发送私聊
+|-
+|colspan=2 align="center"|Auth=106
 |-
 !参数
 !说明
@@ -23,9 +24,10 @@ Auth=106<br>
 
 =CQ_i_sendGroupMsg=
 ==说明==
-发送群聊<br>
-Auth=101<br>
 {|
+|+发送群聊
+|-
+|colspan=2 align="center"|Auth=101
 |-
 !参数
 !说明
@@ -42,9 +44,10 @@ Auth=101<br>
 
 =CQ_i_sendDiscussMsg=
 ==说明==
-发送讨论组<br>
-Auth=103<br>
 {|
+|+发送讨论组
+|-
+|colspan=2 align="center"|Auth=103
 |-
 !参数
 !说明
@@ -61,8 +64,10 @@ Auth=103<br>
 
 =CQ_i_sendLike=
 ==说明==
-发送赞<br>Auth=110<br>
 {|
+|+发送赞
+|-
+|colspan=2 align="center"|Auth=110
 |-
 !参数
 !说明
