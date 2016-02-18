@@ -3,28 +3,34 @@
 若函数以 '''CQCODE''' 开头则返回值为包含酷Q码的字符串。<br>
 <br><br>
 
-==
+=CQ_CharEncode=
 ==说明==
+转义
 ==原型==
-<code></code><br>
+<code>Function CQ_CharEncode(str:ansistring;Comma:boolean):ansistring;</code><br>
 <br><br>
 
-==
+=CQ_CharDecode=
 ==说明==
+反转义
 ==原型==
-<code></code><br>
+<code>Function CQ_CharDecode(str:ansistring):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_Group_At=
 ==说明==
+用于QQ群内at人<br>
+QQID为被@的群成员QQ。该参数为-1，则@全体成员，若次数用尽或权限不足则会转换为文本。
 ==原型==
-<code></code><br>
+<code>function CQCode_Group_At(QQID:int64):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_emoji=
 ==说明==
+发送一个emoji表情<br>
+ID为emoji字符的unicode编号
 ==原型==
-<code></code><br>
+<code>function CQCode_emoji(ID:int64):ansistring;</code><br>
 <br><br>
 
 ==
