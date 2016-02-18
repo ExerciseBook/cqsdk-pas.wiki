@@ -4,10 +4,12 @@
 
 =lib\tools.pas=
 [[函数说明[lib\tools.pas]|lib\tools.pas]]<br>
-一个基本工具的函数库
+一个基本工具的函数库<br>
 
-<br>
+<br><br>
+
 =lib\CoolQ_DllFunction.pas=
-==文件说明==
 酷Q DLL 默认API。<br>
 不打算在此做过多解释<br>
+
+<br><br>
