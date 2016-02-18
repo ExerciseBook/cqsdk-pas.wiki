@@ -456,3 +456,28 @@
 <code>Function CQ_i_setGroupAnonymous(group:int64;operation:boolean):longint;</code><br>
 <br><br>
 
+=CQ_i_setGroupAddRequest=
+==说明==
+{|
+|+置群添加请求
+|-
+|colspan=2 align="center"|Auth=151
+|-
+|'''参数'''
+|'''说明'''
+|-
+|responseflag
+|请求事件收到的“responseflag”参数
+|-
+|subtype
+|根据请求事件的子类型区分 [[常量说明#群请求相关|REQUEST_GROUPADD]] 或 [[常量说明#群请求相关|REQUEST_GROUPINVITE]]
+|-
+|responseoperation
+|填写 [[常量说明#请求处理相关|REQUEST_ALLOW]] 或 [[常量说明#请求处理相关|REQUEST_DENY]]
+|-
+|reason
+|操作理由：仅 [[常量说明#群请求相关|REQUEST_GROUPADD]] 与  [[常量说明#请求处理相关|REQUEST_DENY]] 时有效
+|}
+==原型==
+<code>Function CQ_i_setGroupAddRequest(responseflag:string;subtype:longint;responseoperation:longint;reason:string):longint;</code><br>
+<br><br>
