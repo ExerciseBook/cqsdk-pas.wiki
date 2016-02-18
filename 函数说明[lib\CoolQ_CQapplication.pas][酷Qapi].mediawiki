@@ -42,14 +42,52 @@ Auth=101<br>
 
 =CQ_i_sendDiscussMsg=
 ==说明==
+发送讨论组<br>
+Auth=103<br>
 {|
 |-
 |'''参数'''
 |'''说明'''
 |-
-|
-|
+|DiscussID
+|接受本消息的讨论组的ID
+|-
+|msg
+|你想发送的消息
 |}
 ==原型==
-<code></code><br>
+<code>function CQ_i_sendDiscussMsg(DiscussID:int64;msg:ansistring):longint;</code><br>
 <br><br>
+
+=CQ_i_sendLike=
+==说明==
+{|
+|-
+|'''参数'''
+|'''说明'''
+|-
+|QQID
+|被赞者QQ
+|}
+==原型==
+<code>function CQ_i_sendLike(QQID:int64):longint;</code><br>
+<br><br>
+
+=CQ_i_getRecord=
+==说明==
+接受语音<br>Auth=30<br>
+{|
+|-
+|'''参数'''
+|'''说明'''
+|-
+|filename
+|收到消息中的语音文件名(file)
+|-
+|format
+|应用所需的语音文件格式，目前支持 mp3,amr,wma,m4a,spx,ogg,wav,flac
+|}
+==原型==
+<code>function CQ_i_getRecord(filename,format:ansistring):ansistring;</code><br>
+<br><br>
+
