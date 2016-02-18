@@ -262,3 +262,62 @@
 ==原型==
 <code>function CQ_i_getGroupMemberInfo(groupid,qqid:int64;Var info:CQ_Type_GroupMember;nocache:boolean):longint;</code><br>
 <br><br>
+
+=CQ_i_getAppDirectory=
+==说明==
+{|
+|+取应用目录
+|-
+|colspan=2 align="center"|返回路径字符串，返回的路径末尾带 '''<nowiki>\</nowiki>'''(反斜杠)
+|}
+==原型==
+<code>function CQ_i_getAppDirectory:ansistring;</code><br>
+<br><br>
+
+=CQ_i_addLog=
+==说明==
+{|
+|+记录日志
+|-
+|'''参数'''
+|'''说明'''
+|-
+|priority
+|见 [[常量说明#log相关]]
+|-
+|category
+|日志类型，相当于日志的分类目录什么的
+|-
+|content
+|日志内容
+|-
+|colspan=2 align="center"|返回的数字为日志ID
+|}
+==原型==
+<code>function CQ_i_addLog(priority:longint;const category,content:ansistring):longint;</code><br>
+<br><br>
+
+
+=CQ_i_setFriendAddRequest=
+==说明==
+{|
+|+添加好友请求回复
+|-
+|colspan=2 align="center"|Auth=150
+|-
+|'''参数'''
+|'''说明'''
+|-
+|responseflag
+|通过事件函数参数传递获得
+|-
+|responseoperation
+|填写 [[常量说明#请求处理相关|REQUEST_ALLOW]] 或 [[常量说明#请求处理相关|REQUEST_DENY]]
+|-
+|remark
+|如果是同意添加好友则给他备注的内容
+|}
+==原型==
+<code>function CQ_i_setFriendAddRequest(const responseflag:pchar;responseoperation:longint;const remark:string):longint;</code><br>
+<br><br>
+
