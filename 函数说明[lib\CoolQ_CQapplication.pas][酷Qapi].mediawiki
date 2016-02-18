@@ -142,3 +142,123 @@
 ==原型==
 <code>function CQ_Tools_TextToGroupMember(source:ansistring;Var info:CQ_Type_GroupMember):boolean;</code><br>
 <br><br>
+
+=CQ_Tools_TextToFile=
+==说明==
+{|
+|+文本到群文件
+|-
+|'''参数'''
+|'''说明'''
+|-
+|source
+|原文件信息
+|-
+|info
+|此为变参，用于返回文件信息
+|-
+|colspan=2 align="center"|返回 真 则处理成功 否则处理失败
+|}
+==原型==
+<code>Function CQ_Tools_TextToFile(source:string;info:CQ_Type_GroupFile):boolean;</code><br>
+<br><br>
+
+=CQ_i_GetCookies=
+==说明==
+{|
+|+获取Cookies
+|-
+|colspan=2 align="center"|Auth=20 慎用,此接口需要严格授权 //getCookies
+|-
+|colspan=2 align="center"|返回Cookies信息
+|}
+==原型==
+<code>Function CQ_i_GetCookies():ansistring;</code><br>
+<br><br>
+
+=CQ_i_getCsrfToken=
+==说明==
+{|
+|+获取CsrfToken
+|-
+|colspan=2 align="center"|Auth=20 即QQ网页用到的bkn/g_tk等 慎用,此接口需要严格授权
+|-
+|colspan=2 align="center"|返回CsrfToken
+|}
+==原型==
+<code>Function CQ_i_getCsrfToken():longint;</code><br>
+<br><br>
+
+
+=CQ_i_GetLoginQQ=
+==说明==
+{|
+|+取登陆QQ
+|-
+|colspan=2 align="center"|返回机器人当前登陆的QQ号
+|}
+==原型==
+<code>Function CQ_i_GetLoginQQ():int64;</code><br>
+<br><br>
+
+
+=CQ_i_getLoginNick=
+==说明==
+{|
+|+取登陆QQ昵称
+|-
+|colspan=2 align="center"|返回当前登陆的QQ的昵称
+|}
+==原型==
+<code>Function CQ_i_getLoginNick():string;</code><br>
+<br><br>
+
+=CQ_i_GetStrangerInfo=
+==说明==
+{|
+|+取陌生人信息
+|-
+|colspan=2 align="center"|Auth=131
+|-
+|'''参数'''
+|'''说明'''
+|-
+|QQ
+|你想查的人
+|-
+|info
+|此为变参，用于返回QQ信息
+|-
+|nocache
+|是否'''不'''适用缓存。若不必要 一般填false
+|-
+|colspan=2 align="center"|返回值说明
+|}
+==原型==
+<code>Function CQ_i_GetStrangerInfo(QQ:int64;Var info:CQ_Type_QQ;nocache:boolean):longint;</code><br>
+<br><br>
+
+=CQ_i_getGroupMemberInfo=
+==说明==
+{|
+|+取群成员信息
+|-
+|colspan=2 align="center"|Auth=130
+|-
+|'''参数'''
+|'''说明'''
+|-
+|groupid
+|你想查询的人所在的QQ群群号
+|-
+|qqid
+|你想查询的人的QQ号
+|-
+|nocache
+|是否'''不'''适用缓存。若不必要 一般填false
+|-
+|colspan=2 align="center"|返回值说明
+|}
+==原型==
+<code>function CQ_i_getGroupMemberInfo(groupid,qqid:int64;Var info:CQ_Type_GroupMember;nocache:boolean):longint;</code><br>
+<br><br>
