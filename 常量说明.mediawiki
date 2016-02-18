@@ -15,9 +15,9 @@
 ===换行符相关===
 ====原型====
 <code>Const</code><br>
-<code> CR = #$0d;</code><br>
-<code> LF = #$0a;</code><br>
-<code>  CRLF = CR + LF;</code>
+<code>　CR = #$0d;</code><br>
+<code>　LF = #$0a;</code><br>
+<code>　CRLF = CR + LF;</code>
 ====说明====
 就是普通的换行符←_← 你可以在程序中随意调用<br>
 <br>
@@ -25,9 +25,81 @@
 ===酷Q相关===
 ====原型====
 <code>Const</code><br>
-<code>	CQAPIVER=9;</code><br>
-<code>	CQAPIVERTEXT='9';</code><br>
-<code>	CQAPPINFO=CQAPIVERTEXT+','+CQAPPID;</code><br>
+<code>　CQAPIVER=9;</code><br>
+<code>　CQAPIVERTEXT='9';</code><br>
+<code>　CQAPPINFO=CQAPIVERTEXT+','+CQAPPID;</code><br>
 ====说明====
 返回给酷Q的一些信息，这三行不用修改<br>
-你只需要修改[[常量说明#CQAPPID|CQAPPID]]的值就行了
+你只需要修改[[常量说明#CQAPPID|CQAPPID]]的值就行了<br>
+<br>
+
+===事件处理相关===
+====原型====
+<code>Const</code><br>
+<code>	EVENT_IGNORE=0;        //事件_忽略</code><br>
+<code>	EVENT_BLOCK=1;         //事件_拦截</code><br>
+====说明====
+酷Q时间函数返回值。<br>
+如 _eventPrivateMsg 事件中的说明 <br>
+<code>{</code><br>
+<code>* Type=21 私聊消息</code><br>
+<code>* subType 子类型，11/来自好友 1/来自在线状态 2/来自群 3/来自讨论组</code><br>
+<code>}</code><br>
+<code>Function code_eventPrivateMsg(</code><br>
+<code>　　　　　　subType,sendTime　　　　:longint;</code><br>
+<code>　　　　　　fromQQ　　　　　　　　　　:int64;</code><br>
+<code>　　　　　　const msg　　　　　　　　:ansistring;</code><br>
+<code>　　　　　　font　　　　　　　　　　:longint):longint;</code><br>
+<code>Begin</code><br>
+<code>　　exit(EVENT_IGNORE);</code><br>
+<code>　　　　//如果要回复消息，请调用酷Q方法发送，并且这里 exit(EVENT_BLOCK) - 截断本条消息，不再继续处理  注意：应用优先级设置为"最高"(10000)时，不得使用本返回值</code><br>
+<code>　　　　//如果不回复消息，交由之后的应用/过滤器处理，这里 exit(return EVENT_IGNORE) - 忽略本条消息</code><br>
+<code>End;</code><br>
+<br>
+
+===请求处理相关===
+====原型====
+<code>Const</code><br>
+<code>　REQUEST_ALLOW=1;       //请求_通过</code><br>
+<code>　REQUEST_DENY=2;        //请求_拒绝</code><br>
+====说明====
+处理加群信息，加好友信息什么的都是用这个来 通过/拒绝 的<br>
+<br>
+
+===群请求相关===
+====原型====
+<code>Const</code><br>
+<code>　REQUEST_GROUPADD=1;    //请求_群添加    他人申请入群 </code><br>
+<code>　REQUEST_GROUPINVITE=2; //请求_群邀请    自己(即登录号)受邀入群</code><br>
+====说明====
+事件 eventRequest_AddGroup 中的 subtype。<br>
+可以直接 if subtype=REQUEST_GROUPADD 这样用。<strike>虽然我觉得没什么乱用。</strike><br>
+<br>
+
+===log相关===
+====原型====
+<code>Const</code><br>
+<code>	CQLOG_DEBUG=0;           //调试 灰色</code><br>
+<code>	CQLOG_INFO=10;           //信息 黑色</code><br>
+<code>	CQLOG_INFOSUCCESS=11;    //信息(成功) 紫色</code><br>
+<code>	CQLOG_INFORECV=12;       //信息(接收) 蓝色</code><br>
+<code>	CQLOG_INFOSEND=13;       //信息(发送) 绿色</code><br>
+<code>	CQLOG_WARNING=20;        //警告 橙色</code><br>
+<code>	CQLOG_ERROR=30;          //错误 红色</code><br>
+<code>	CQLOG_FATAL=40;          //致命错误 深红</code><br>
+====说明====
+函数 CQ_i_addLog 中的 priority 参数</br>
+<br>
+
+===悬浮窗相关===
+====原型====
+<code>Const</code><br>
+<code>	//悬浮窗颜色</code><br>
+<code>	CQSuspensionWindow_Green=1;</code><br>
+<code>	CQSuspensionWindow_Orange=2;</code><br>
+<code>	CQSuspensionWindow_Red=3;</code><br>
+<code>	CQSuspensionWindow_DarkRed=4;</code><br>
+<code>	CQSuspensionWindow_Black=5;</code><br>
+<code>	CQSuspensionWindow_grey=6;
+====说明===
+还没写完，暂时没用。
