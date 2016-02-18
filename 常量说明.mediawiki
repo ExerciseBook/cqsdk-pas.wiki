@@ -88,7 +88,7 @@
 <code>	CQLOG_ERROR=30;          //错误 红色</code><br>
 <code>	CQLOG_FATAL=40;          //致命错误 深红</code><br>
 ====说明====
-函数 CQ_i_addLog 中的 priority 参数</br>
+函数 CQ_i_addLog 中的 priority 参数<br>
 <br>
 
 ===悬浮窗相关===
