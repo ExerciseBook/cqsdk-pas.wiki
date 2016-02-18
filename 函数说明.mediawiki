@@ -14,7 +14,7 @@
 
 <br><br>
 
-=CoolQ_Tools.pas=
+=lib\CoolQ_Tools.pas=
 [[函数说明[lib\CoolQ_Tools.pas]|lib\CoolQ_Tools.pas]]<br>
 相关工具函数库<br>
 <br><br>
