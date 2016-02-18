@@ -481,3 +481,46 @@
 ==原型==
 <code>Function CQ_i_setGroupAddRequest(responseflag:string;subtype:longint;responseoperation:longint;reason:string):longint;</code><br>
 <br><br>
+
+=CQ_i_setGroupLeave=
+==说明==
+{|
+|+置群退出
+|-
+|colspan=2 align="center"|Auth=127 慎用,此接口需要严格授权
+|-
+|'''参数'''
+|'''说明'''
+|-
+|group
+|你想退出/解散的群的群号
+|-
+|Disband
+|true解散本群[群主] false退出本群[群管/群员]
+|}
+==原型==
+<code>Function CQ_i_setGroupLeave(group:int64;isdisband:boolean):longint;</code><br>
+<br><br>
+
+=CQ_i_setGroupMute=
+==说明==
+{|
+|+置群员禁言
+|-
+|colspan=2 align="center"|Auth=121
+|-
+|'''参数'''
+|'''说明'''
+|-
+|groupid
+|你想操作的人所在的QQ群的群号
+|-
+|QQID
+|你想操作的人的群号
+|-
+|duration
+|禁言时长 单位秒 若为0则为取消禁言
+|}
+==原型==
+<code>function CQ_i_setGroupMute(groupid,QQID,duration:int64):longint;</code><br>
+<br><br>
