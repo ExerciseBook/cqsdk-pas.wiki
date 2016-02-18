@@ -16,5 +16,6 @@
 
 
 =lib\CoolQ_CQapplication.pas=
-[[函数说明[lib\CoolQ_CQapplication.pas]|lib\CoolQ_CQapplication.pas]]<br>
+[[函数说明[lib\CoolQ_CQapplication.pas][酷Q码]|lib\CoolQ_CQapplication.pas 酷Q码相关函数]]<br>
+[[函数说明[lib\CoolQ_CQapplication.pas][酷Qapi]|lib\CoolQ_CQapplication.pas 酷QAPI相关函数]]<br>
 本SDK的函数所在的地方<br>
