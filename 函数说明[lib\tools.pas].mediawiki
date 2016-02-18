@@ -1,0 +1,73 @@
+=lib\Tools.pas=
+==文件说明==
+基本操作函数库<br>
+===PtoS===
+====说明====
+Char* 转换到 字符串
+====原型====
+<code>Function PtoS(a:pchar):ansistring;</code>
+<br><br>
+
+===StoP===
+====说明====
+字符串 转换到 Char*
+====原型====
+<code>Function StoP(a:ansistring):Pchar;</code>
+<br><br>
+
+===NumToChar===
+====说明====
+数字 转换到 字符串
+====原型====
+<code>Function NumToChar(a:int64):string;</code>
+<br><br>
+
+===CharToNum===
+====说明====
+字符串 转换到 数字
+====原型====
+<code>Function CharToNum(a:string):int64;</code>
+<br><br>
+
+===RealToChar===
+====说明====
+双精浮点 转换到 字符串
+====原型====
+<code>Function RealToChar(a:real):string;</code>
+<br><br>
+
+===CharToReal====
+====说明====
+字符串 转换到 双精浮点
+====原型====
+<code>Function CharToReal(a:string):real;</code>
+<br><br>
+
+===RealToDisplay===
+====说明====
+双精浮点 转换到 能看的字符串<br>
+传递的参数中<br>
+*a 代表 被格式化的双击浮点数
+*b 代表 保留多少位小数 b∈{x | x<=16 , x∈N*}
+====原型====
+<code>Function RealToDisplay(a:real;b:longint):string;</code>
+<br><br>
+
+===String_Choose===
+====说明====
+用于选择←_←<br>
+<br>
+若 expression 为真 <br>
+　　　　则 返回 '''字符串a'''<br>
+　　　否则 返回 '''字符串b'''<br>
+====原型====
+<code>Function String_Choose(expression:boolean;a,b:ansistring):ansistring;</code>
+<br><br>
+
+===Message_Replace===
+====说明====
+子文本替换<br>
+把'''字符串a'''中的所有'''字符串b'''子串都替换成'''字符串c'''
+====原型====
+<code>Procedure Message_Replace(var a,b,c:ansistring);</code>
+<br><br>
