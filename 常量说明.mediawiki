@@ -30,4 +30,4 @@
 <code>	CQAPPINFO=CQAPIVERTEXT+','+CQAPPID;</code><br>
 ====说明====
 返回给酷Q的一些信息，这三行不用修改<br>
-你只需要修改[[常量说明#APPID|CQAPPID]]的值就行了
+你只需要修改[[常量说明#CQAPPID|CQAPPID]]的值就行了
