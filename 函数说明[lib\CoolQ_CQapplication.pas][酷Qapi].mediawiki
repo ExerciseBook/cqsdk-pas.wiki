@@ -120,3 +120,25 @@
 ==原型==
 <code>function CQ_Tools_TextToAnonymous(source:ansistring;Var Anonymous:CQ_Type_GroupAnonymous):boolean;</code><br>
 <br><br>
+
+=CQ_Tools_TextToGroupMember=
+==说明==
+{|
+|+文本到群员
+|-
+|colspan=2 align="center"|不建议使用本函数。可使用 [[函数说明[lib\CoolQ_CQapplication.pas][酷Qapi]#Q_i_getGroupMemberInfo|CQ_i_getGroupMemberInfo]] 代替
+|-
+|'''参数'''
+|'''说明'''
+|-
+|source
+|原群成员信息
+|-
+|info
+|此为变参，用于返回群成员信息
+|-
+|colspan=2 align="center"|返回 真 则处理成功 否则处理失败
+|}
+==原型==
+<code>function CQ_Tools_TextToGroupMember(source:ansistring;Var info:CQ_Type_GroupMember):boolean;</code><br>
+<br><br>
