@@ -435,3 +435,24 @@
 ==原型==
 <code>Function CQ_i_setGroupAdmin(group,qq:int64;operation:boolean):longint;</code><br>
 <br><br>
+
+=CQ_i_setGroupAnonymous=
+==说明==
+{|
+|+置群匿名设置
+|-
+|colspan=2 align="center"|Auth=125
+|-
+|'''参数'''
+|'''说明'''
+|-
+|group
+|你想操作的群
+|-
+|operation
+|true开启匿名 false关闭匿名
+|}
+==原型==
+<code>Function CQ_i_setGroupAnonymous(group:int64;operation:boolean):longint;</code><br>
+<br><br>
+
