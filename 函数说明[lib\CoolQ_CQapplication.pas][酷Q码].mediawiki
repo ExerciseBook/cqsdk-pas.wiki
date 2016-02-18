@@ -33,62 +33,86 @@ ID为emoji字符的unicode编号
 <code>function CQCode_emoji(ID:int64):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_face=
 ==说明==
+发送一个QQ表情<br>
+ID为0-170的数字
 ==原型==
-<code></code><br>
+<code>function CQCode_face(ID:int64):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_Shake=
 ==说明==
+窗口抖动（仅支持好友消息使用）
 ==原型==
-<code></code><br>
+<code>function CQCode_Shake:ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_anonymous=
 ==说明==
+本CQ码需加在消息的开头。<br>
+当 Force 为false时，代表不强制使用匿名，如果匿名失败将转为普通消息发送。<br>
+当 Force 为true时，代表强制使用匿名，如果匿名失败将取消该消息的发送。<br>
 ==原型==
-<code></code><br>
+<code>function CQCode_anonymous(Force:boolean):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_image=
 ==说明==
+url为图片文件名称，图片存放在酷Q目录的data\image\下
 ==原型==
-<code></code><br>
+<code>function CQCode_image(url:ansistring):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_Music=
 ==说明==
+source为音乐平台类型，目前支持qq、163、xiami<br>
+musicid为对应音乐平台的数字音乐id<br>
+注意：音乐只能作为单独的一条消息发送<br>
 ==原型==
-<code></code><br>
+<code>function CQCode_Music(source:string;musicid:int64):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_bface=
 ==说明==
+id为该原创表情的ID，存放在酷Q目录的data\bface\下
 ==原型==
-<code></code><br>
+<code>function CQCode_bface(ID:int64):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_record=
 ==说明==
+url为音频文件名称，音频存放在酷Q目录的data\record\下<br>
+magic为是否为变声，若该参数为true则显示变声标记。<br>
 ==原型==
-<code></code><br>
+<code>function CQCode_record(url:ansistring;magic:boolean):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_rps=
 ==说明==
+id为猜拳结果的类型，暂不支持发送时自定义。该参数可被忽略。<br>
+1 - 猜拳结果为石头<br>
+2 - 猜拳结果为剪刀<br>
+3 - 猜拳结果为布
 ==原型==
-<code></code><br>
+<code>function CQCode_rps(ID:int64):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_dice=
 ==说明==
+id对应掷出的点数，暂不支持发送时自定义。该参数可被忽略。
 ==原型==
-<code></code><br>
+<code>function CQCode_dice(ID:int64):ansistring;</code><br>
 <br><br>
 
-==
+=CQCode_share=
 ==说明==
+分享链接<br>
+url - 欲分享的页面的地址<br>
+title - 分享卡片的标题，可以为空。PCQQ上大约最多容纳12字(指中文字符,下同)/行；AndroidQQ大约最多容纳9字/行；最多两行。<br>
+content - 	分享卡片的内容，可以为空。PCQQ上大约最多容纳15字(指中文字符,下同)/行；AndroidQQ大约最多容纳9字/行；卡片包括标题在内最多显示四行文字，扣除标题所占的行数即为内容最大行数。<br>
+image - 分享卡片的预览图片。目前只支持网络url地址<br>
+　　【　来源:[https://cqp.cc/t-23319-1-1 酷Q社区[酷Q_Air/Pro_SDK_民间版]]
 ==原型==
-<code></code><br>
+<code>function CQCode_share(url,title,Content,image:ansistring):ansistring;</code><br>
 <br><br>
