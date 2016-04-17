@@ -11,4 +11,4 @@ V9
 #[[变量说明]]<br>
 #[[常量说明]]<br>
 #[[函数说明]]<br>
-#[[伪Essentials_仿GroupManager相关函数]]<br>
+##[[伪Essentials_仿GroupManager|权限API]]<br>
