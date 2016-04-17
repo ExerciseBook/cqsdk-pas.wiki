@@ -30,7 +30,7 @@ GroupManager相关函数说明<br>
 |返回值
 |含义
 |-
-|-1
+|<nowiki>-1</nowiki>
 |未被赋予权限
 |-
 |0
