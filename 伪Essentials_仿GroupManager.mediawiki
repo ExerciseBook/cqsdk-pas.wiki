@@ -41,7 +41,7 @@ GroupManager相关函数说明<br>
 |}
 <br><br>
 
-=GM_GetPermissionValue_=
+=GM_GetPermissionValue=
 ==说明==
 {|
 |+获取权限信息
@@ -61,7 +61,7 @@ GroupManager相关函数说明<br>
 |你所查询的权限
 |}
 ==原型==
-<code>function GM_GetPermissionValue_(Group,QQ:int64;Permission:Ansistring):Ansistring;</code><br>
+<code>function GM_GetPermissionValue(Group,QQ:int64;Permission:Ansistring):Ansistring;</code><br>
 ==返回值==
 假设你赋予了该用户 <strike>kumaozifuhua.meirishiyongzuidacishu.3</strike> com.vzstars.iconv.limit.3 <br>
 你想获得后面的 '''3''' 来判断这个人是否达到了使用上限。你需要在查询的权限里面查询 "com.vzstars.iconv.limit" 将会的得到以下结果：
