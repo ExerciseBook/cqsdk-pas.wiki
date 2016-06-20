@@ -79,6 +79,25 @@
 <code>function CQ_i_sendLike(QQID:int64):longint;</code><br>
 <br><br>
 
+=CQ_i_sendLikeV2=
+==说明==
+{|
+|+连续发送赞
+|-
+|colspan=2 align="center"|Auth=110
+|-
+!参数
+!说明
+|-
+|QQID
+|被赞者QQ
+|-
+|times
+|赞次数【上限10】
+|}
+==原型==
+<code>function CQ_i_sendLike(QQID:int64):longint;</code><br>
+<br><br>
 =CQ_i_getRecord=
 ==说明==
 {|
